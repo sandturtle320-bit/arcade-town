@@ -57,7 +57,11 @@ title: 程式設計與實習（一）：小鎮電玩店（三小時實作）　�
 ::::
 
 ![貼圖_1]()
-
+![image](https://hackmd.io/_uploads/SJXHHERl7l.png)
+![image](https://hackmd.io/_uploads/HJVIBNCemx.png)
+![image](https://hackmd.io/_uploads/ryfDSNAgQe.png)
+![image](https://hackmd.io/_uploads/ByGdSN0eQg.png)
+![image](https://hackmd.io/_uploads/SJbtB40lXg.png)
 ---
 
 
